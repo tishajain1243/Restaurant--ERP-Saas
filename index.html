@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Order</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="order-container">
+    <h2>🛒 Order</h2>
+
+    <div class="tabs">
+      <button id="dineInTab" class="tab active">Dine-in</button>
+      <button id="parcelTab" class="tab">Parcel</button>
+    </div>
+
+    <form id="orderForm">
+      <div class="customer-info">
+        <input type="text" id="tableNumber" name="table_number" placeholder="Table Number">
+        <input type="text" id="customerName" name="customer_name" placeholder="Customer Name">
+        <input type="text" id="phone" name="phone" placeholder="Phone">
+      </div>
+
+      <div class="add-item-form">
+        <input type="text" id="newItemName" placeholder="Item Name">
+        <input type="number" id="newItemPrice" placeholder="Price">
+        <button type="button" id="addItemBtn">Add Item</button>
+      </div> 
+
+      <div id="orderList" class="order-list">
+      
+      </div>
+
+      <div class="total-section">
+        <span>Total: ₹<span id="totalAmount">0</span></span>
+        <button type="submit" id="submitOrder">Submit Order</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
